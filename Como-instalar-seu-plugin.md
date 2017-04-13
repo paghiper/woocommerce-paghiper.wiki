@@ -20,7 +20,7 @@ Para instalar seu plugin, siga os passos abaixo:
 ![](https://github.com/paghiper/woocommerce-paghiper/blob/master/images/install_wc_5.jpg?raw=true)
 
 8. Preencha as configurações com os dados da sua conta!
-![](https://github.com/paghiper/woocommerce-paghiper/blob/master/images/install_wc_6.jpg?raw=true)
+![](https://github.com/paghiper/woocommerce-paghiper/blob/master/images/install_wc_6_.jpg?raw=true)
 
 Caso não possua uma conta PagHiper, <a href='https://www.paghiper.com/abra-sua-conta/' target='_blank'><strong> crie a sua aqui</strong></a> <br>
        Precisa de ajuda para criar sua conta? <a href='https://www.paghiper.com/duvidas/como-se-cadastrar-no-paghiper/' target='_blank'><strong> clique aqui e veja como criar de maneira rápida e facil.</strong></a><br></li>
