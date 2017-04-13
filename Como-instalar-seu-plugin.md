@@ -8,7 +8,7 @@ Para instalar seu plugin, siga os passos abaixo:
 ![](https://github.com/paghiper/woocommerce-paghiper/blob/master/images/install_wc_1.jpg?raw=true)
 
 4. Suba o arquivo "woocommerce-paghiper.zip" que você acabou de baixar do site da PagHiper
-![](https://github.com/paghiper/woocommerce-paghiper/blob/master/images/install_wc_2.jpg?raw=true)
+![](https://github.com/paghiper/woocommerce-paghiper/blob/master/images/install_wc_2_.jpg?raw=true)
 
 5. Ative o Plugin e vá até a configuração do WooCommerce
 ![](https://github.com/paghiper/woocommerce-paghiper/blob/master/images/install_wc_3.jpg?raw=true)
